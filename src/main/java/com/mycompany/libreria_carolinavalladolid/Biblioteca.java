@@ -7,18 +7,21 @@ package com.mycompany.libreria_carolinavalladolid;
 import java.util.ArrayList;
 
 /**
- *
- * @author SO_LAB1_PC07
- */
-public class Biblioteca {
-    Autor autor1 = new Autor("Jorge", "Ecuatoriano");
+ *Autor autor1 = new Autor("Jorge", "Ecuatoriano");
     Autor autor2 = new Autor("Felipe", "Boliviano");
     Autor autor3 = new Autor("Clara", "Venezolana");
     Autor autor4 = new Autor("Vicente", "Colombiano");
     Autor autor5 = new Autor("Ana", "Española");
+ * @author SO_LAB1_PC07
+ */
+public class Biblioteca {
+    
     
     ArrayList<Libro> libros =new ArrayList<>();
     public Autor autores[]=new Autor[4];
+    for(){
+    
+    }
     int totalL; 
     public Libro agregarLibro(Libro libro){
         if(totalL !=0){

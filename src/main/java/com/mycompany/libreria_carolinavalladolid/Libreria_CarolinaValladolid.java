@@ -16,5 +16,8 @@ public class Libreria_CarolinaValladolid {
 
     public static void main(String[] args) {
         //Libro libro1 = new Libro("Azul", , "Terror", 23,3);
+        Biblioteca biblioteca1 = new Biblioteca();
+        
+        biblioteca1.mostrarLibros();
     }
 }
